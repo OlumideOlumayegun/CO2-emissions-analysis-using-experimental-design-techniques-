@@ -1,6 +1,6 @@
 # CO₂ Emissions Analysis Using Experimental Design Techniques
 
-[banner image](./images/banner_image.png)
+![banner image](images/banner_image.png)
 
 ## Overview
 
@@ -173,7 +173,7 @@ The project includes:
 * Statistical comparison outputs
 * Corrected p-value analysis
 
-[boxplot](./images/boxplot.png)
+![boxplot](./images/boxplot.png)
 
 ---
 
